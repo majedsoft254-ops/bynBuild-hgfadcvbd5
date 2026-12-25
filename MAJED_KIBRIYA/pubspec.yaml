@@ -1,0 +1,29 @@
+name: majed_kibriya
+description: MAJED KIBRIYA - Arabic pride quotes app by Majed Barhout
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  share_plus: ^10.1.2
+  url_launcher: ^6.3.1
+  google_fonts: ^6.2.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/background.png
+    - assets/app_icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/app_icon.png"
+  min_sdk_android: 21
